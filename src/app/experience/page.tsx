@@ -59,30 +59,6 @@ export default function Experience() {
         }
       ]
     },
-    {
-      company: "Tata Group",
-      roles: [
-        {
-          title: "Generative AI Engineer (Internship)",
-          date: "Jul 2025 - Aug 2025",
-          type: "Internship",
-          description: "Executed a job simulation in AI-driven data analytics for Tata iQ's Financial Services team. Leveraged GenAI tools for exploratory data analysis to identify risk indicators. Designed an automated collections strategy using Agentic AI, balancing operational efficiency with ethical compliance.",
-          skills: ["Strategic Thinking", "Exploratory Data Analysis", "Generative AI"]
-        }
-      ]
-    },
-    {
-      company: "JPMorganChase",
-      roles: [
-        {
-          title: "Quantitative Researcher (Internship)",
-          date: "Jun 2025 - Jul 2025",
-          type: "Internship",
-          description: "Applied quantitative research methods to analyze a loan portfolio, estimating customer default probabilities. Utilized dynamic programming to categorize FICO scores and enhance default prediction models.",
-          skills: ["Statistics", "Data Analysis", "Dynamic Programming"]
-        }
-      ]
-    }
   ];
 
   return (
