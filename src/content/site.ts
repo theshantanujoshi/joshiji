@@ -150,18 +150,6 @@ export const experience: Experience[] = [
     ],
     stack: ["Frontend engineering", "Product management", "UAT"],
   },
-  {
-    organization: "Tata Group",
-    role: "Generative AI Engineer Intern",
-    period: "Jul 2025 — Aug 2025",
-    summary:
-      "Worked on risk analytics and agentic collections strategy in a financial-services simulation.",
-    points: [
-      "Performed exploratory data analysis and built delinquency predictive frameworks.",
-      "Designed an automated collections strategy with attention to operational and ethical constraints.",
-    ],
-    stack: ["Generative AI", "EDA", "Risk analytics"],
-  },
 ];
 
 export const education = [
